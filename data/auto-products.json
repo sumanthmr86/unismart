@@ -13174,5 +13174,69 @@
     "priceUpdatedOn": "2026-12-07T13:09:00.276Z",
     "featured": false,
     "deal": false
+  },
+  {
+    "id": "ambrane-universal-travel-socket-international-all-in-one-worldwide-2",
+    "slug": "ambrane-universal-travel-socket-international-all-in-one-worldwide-2",
+    "name": "Ambrane Universal Travel Socket",
+    "brand": "Ambrane",
+    "category": "power-charging",
+    "priceInr": 799,
+    "previousPriceInr": 1499,
+    "rating": 4.4,
+    "ratingCount": 865,
+    "uniSmartScore": 9.1,
+    "shortRecommendation": "Top-rated charger on Amazon India — Universal Travel Socket",
+    "description": "Ambrane Universal Travel Socket. Top-rated charger on Amazon India — Universal Travel Socket. Popular on Amazon India with a live price that updates automatically. Backed by rated 4.4/5 and 865 Amazon reviews. Universal Travel Socket: The 9-hole universal socket is designed to accommodate a wide variety of plug types, providing seamless connectivity for diverse electronic devices. This universal compatibility ensures ease of use across multiple regions.. High Output Power: With a maximum output of 2500W, the ATA-03 can power high-consumption devices such as laptops, kitchen appliances, and other electronic equipment, delivering consistent and reliable performance.. Multi-Standard Plug Support: The ATA-03 is equipped with plug compatibility for US, UK, AUS, and EU standards, enabling its use across a vast number of countries. This ensures you have a single, reliable adapter for all your travel needs",
+    "specs": [
+      {
+        "label": "Colour",
+        "value": "Black"
+      },
+      {
+        "label": "Item Weight",
+        "value": "96 g"
+      },
+      {
+        "label": "Input Voltage",
+        "value": "5 Volts"
+      },
+      {
+        "label": "Item dimensions L x W x H",
+        "value": "6 x 6 x 3 Centimeters"
+      }
+    ],
+    "pros": [
+      "Universal Travel Socket: The 9-hole universal socket is designed to accommodate a wide variety of plug types, providing seamless connectivity for diverse electronic devices. This universal compatibility ensures ease of use across multiple regions.",
+      "High Output Power: With a maximum output of 2500W, the ATA-03 can power high-consumption devices such as laptops, kitchen appliances, and other electronic equipment, delivering consistent and reliable performance.",
+      "Multi-Standard Plug Support: The ATA-03 is equipped with plug compatibility for US, UK, AUS, and EU standards, enabling its use across a vast number of countries. This ensures you have a single, reliable adapter for all your travel needs.",
+      "Compatibility in Over 150+ Countries: Engineered for global use, this adapter features pin configurations that are compatible with outlets in more than 150 countries, eliminating the need for multiple adapters during international travel."
+    ],
+    "cons": [],
+    "bestFor": [
+      "Topping up devices around campus",
+      "Hostel sockets and travel"
+    ],
+    "notIdealFor": [
+      "Specialist setups beyond phones, laptops and tablets"
+    ],
+    "deals": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.in/dp/B0DPKYKC8J?tag=unismart00-21",
+        "priceInr": 799,
+        "note": "Auto-listed on Amazon India with live pricing"
+      },
+      {
+        "retailer": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Ambrane%20Universal%20Travel%20Socket",
+        "note": "Compare price on Flipkart"
+      }
+    ],
+    "reviews": [],
+    "image": "https://m.media-amazon.com/images/I/61TQIZKgEKL._SL1500_.jpg",
+    "priceUpdatedOn": "2026-12-14T18:59:44.201Z",
+    "featured": false,
+    "deal": true
   }
 ]
