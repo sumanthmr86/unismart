@@ -1,6 +1,6 @@
 {
   "hp-victus-15": {
-    "priceInr": 104899,
+    "priceInr": 109000,
     "previousPriceInr": 101199,
     "updatedAt": "2026-12-19"
   },
@@ -15,12 +15,12 @@
     "updatedAt": "2026-12-19"
   },
   "lenovo-ideapad-slim-3": {
-    "priceInr": 77240,
+    "priceInr": 76890,
     "previousPriceInr": 95000,
     "updatedAt": "2026-12-19"
   },
   "oneplus-nord-buds-3": {
-    "priceInr": 1699,
+    "priceInr": 2399,
     "previousPriceInr": 2799,
     "updatedAt": "2026-12-19"
   },
@@ -40,7 +40,7 @@
     "updatedAt": "2026-12-19"
   },
   "skybags-brat-backpack": {
-    "priceInr": 1028,
+    "priceInr": 1029,
     "previousPriceInr": 2100,
     "updatedAt": "2026-12-19"
   },
@@ -85,8 +85,8 @@
     "updatedAt": "2026-12-19"
   },
   "havells-extension-board-4-socket": {
-    "priceInr": 569,
-    "previousPriceInr": 949,
+    "priceInr": 574,
+    "previousPriceInr": 804,
     "updatedAt": "2026-12-19"
   },
   "classmate-notebook-pack": {
